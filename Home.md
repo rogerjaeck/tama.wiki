@@ -1,4 +1,4 @@
-# Task Manager - tama
+# TAMA - Task Manager
 
 **tama** lets you organize your tasks.
 
